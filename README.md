@@ -1,0 +1,2 @@
+# tetsudatte-bot
+てつだってアプリのDiscord版
